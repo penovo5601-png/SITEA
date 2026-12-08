@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { applyNewsWindow, fetchStockNews } from "@/lib/news";
+import { analyzeNewsLayer } from "@/lib/research/news-materiality";
 import { GLOBAL_STOCKS_DIRECTORY } from "@/data/globalStocks";
 import { RESEARCH_VERSION } from "@/lib/research/analyze-market";
 export const dynamic = "force-dynamic";
